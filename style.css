@@ -1,0 +1,44 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.65;
+  color: #1a1a1a;
+  background: #faf9f6;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+.eyebrow {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 13px; font-weight: 700; letter-spacing: .12em;
+  text-transform: uppercase; color: #555; margin: 0 0 8px;
+}
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+h3 { font-size: 18px; margin: 24px 0 6px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.lede { font-size: 19px; line-height: 1.55; color: #333; }
+.meta { color: #555; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; }
+.meta strong { color: #1a1a1a; }
+a { color: #0b5fff; }
+a:visited { color: #5b3ea8; }
+.back { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; margin-bottom: 24px; }
+.cards { display: grid; gap: 16px; margin-top: 32px; }
+@media (min-width: 600px) { .cards { grid-template-columns: 1fr 1fr; } }
+.card { border: 1px solid #ddd; border-radius: 12px; padding: 20px; background: #fff; }
+.card h2 { margin-top: 0; }
+.card p { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.55; }
+.card-blue { border-top: 4px solid #2563eb; }
+.card-green { border-top: 4px solid #16a34a; }
+.btn {
+  display: inline-block; margin-top: 6px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 600; font-size: 15px; text-decoration: none;
+  background: #1a1a1a; color: #fff !important; padding: 10px 16px; border-radius: 8px;
+}
+.btn:hover { background: #333; }
+footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #ddd; color: #555; font-size: 14px; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+code { font-size: .9em; background: #f0ede8; padding: 1px 5px; border-radius: 4px; }

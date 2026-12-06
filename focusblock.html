@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusBlock — Privacy Policy | Quinn Studios</title>
+<meta name="description" content="Privacy policy for FocusBlock, a Chrome extension by Quinn Studios. Block lists and stats are stored locally in your browser; the extension makes zero network requests.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <p class="back"><a href="index.html">&larr; Quinn Studios privacy policies</a></p>
+  <h1>FocusBlock — Privacy Policy</h1>
+  <p class="meta"><strong>Last updated:</strong> 5 December 2026<br>
+  <strong>Developer:</strong> Quinn Studios (a student project; parent-owned accounts for any payment)</p>
+
+  <h2>What FocusBlock does</h2>
+  <p>FocusBlock runs a focus timer (15/25/50 minutes) and, while a session is active, redirects a list of distracting websites to a local “focus session in progress” page. It also keeps simple counts: sessions completed, minutes focused, and number of blocked visits.</p>
+
+  <h2>What data is collected</h2>
+  <ul>
+    <li><strong>Your block list.</strong> The domains you add to the custom block list, stored locally.</li>
+    <li><strong>Focus stats.</strong> Counts only: sessions completed, minutes focused, blocked-visit count. No URLs, no page titles, no timestamps of individual visits.</li>
+    <li><strong>Timer state.</strong> The current session’s end time, stored locally so the timer survives closing the popup.</li>
+    <li><strong>Licence key (optional).</strong> If you buy FocusBlock Pro, the licence key you paste in is stored locally to unlock Pro features.</li>
+    <li><strong>Homework schedule (Pro).</strong> The hours you choose for auto-start, stored locally.</li>
+  </ul>
+
+  <h2>What data is NOT collected</h2>
+  <ul>
+    <li>No browsing history. FocusBlock checks each navigation’s domain against your block list locally in the browser (via <code>chrome.webNavigation</code>) and only counts how many times a blocked site was hit — it does not log which sites you visit, and the blocked-visit counter increments without recording the URL. (The name of the most recently blocked site is kept locally only so the blocked page can show it.)</li>
+    <li>No personal information, no account, no sign-in.</li>
+    <li>No analytics, no tracking, no advertising identifiers.</li>
+  </ul>
+
+  <h2>Where data is stored</h2>
+  <p>Everything is stored <strong>locally in your browser</strong> using Chrome’s <code>chrome.storage.local</code> API. The extension makes <strong>zero network requests</strong> — there is no FocusBlock server.</p>
+
+  <h2>Data sharing</h2>
+  <p>None. No data leaves your device.</p>
+
+  <h2>Data deletion</h2>
+  <p>Remove custom blocked sites from the popup list. Stats reset when you uninstall the extension, which deletes all stored data.</p>
+
+  <h2>Children’s privacy</h2>
+  <p>FocusBlock is designed for students doing homework. It collects no personal information from anyone, including children under 13, and requires no account.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the “Last updated” date above will change and the new policy will ship with the next extension update.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: use the support link on the Chrome Web Store listing (Quinn Studios).</p>
+
+  <footer>
+    <p>Quinn Studios — <a href="index.html">Privacy policies</a> · <a href="clipstudy.html">ClipStudy privacy policy</a></p>
+  </footer>
+</main>
+</body>
+</html>
